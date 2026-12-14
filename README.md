@@ -22,7 +22,7 @@ so add the theme under `docs/`:
 
 ```shell
 git submodule add -b zensical https://github.com/Dyalog/documentation-theme docs/documentation-theme
-```shell
+```
 
 Then in `zensical.toml`:
 
